@@ -1,0 +1,18 @@
+LC STUDIO · EL FEED DE NUESTRAS MARCAS
+======================================
+
+Cómo publicarlo (gratis):
+1. Entrá a https://app.netlify.com/drop  (o https://vercel.com)
+2. Arrastrá la carpeta "lcstudio-feed" completa.
+3. Copiá el link y ponelo en la bio de Instagram.
+
+Qué hace:
+- En celular se ve como un feed de Instagram a pantalla completa.
+- En computadora aparece dentro de un celular, con textos a los costados.
+- Historias: tocá un cliente para ver su ficha y el botón a su Instagram.
+- Publicaciones: doble toque = corazón. "Seguir" abre su Instagram.
+- Páginas web: publicaciones "patrocinadas" en carrusel con vista previa en vivo.
+- WhatsApp: ícono arriba, historia "Tu marca", botón "+" y el mensaje final.
+
+Para editar: abrí index.html y buscá "DATOS (editá acá)".
+Visualizaciones: datos reales de "Tu panel" de Instagram (últimos 30 días, 26/12/2026).
